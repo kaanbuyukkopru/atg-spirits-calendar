@@ -1,0 +1,699 @@
+{
+ "updated": "2026-12-28",
+ "events": [
+  {
+   "id": "burns-night",
+   "name": "Burns Night",
+   "rule": {
+    "t": "fixed",
+    "m": 1,
+    "d": 25
+   },
+   "city": "Scotland and worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "whisky"
+   ],
+   "note": "Scotland's toast to Robert Burns, marked with haggis, poetry and a dram of Scotch.",
+   "guide": "/whisky"
+  },
+  {
+   "id": "victoria-whisky-festival",
+   "name": "Victoria Whisky Festival",
+   "tba": [
+    1,
+    "Usually mid-January"
+   ],
+   "city": "Victoria, BC",
+   "country": "Canada",
+   "venue": "Hotel Grand Pacific",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Volunteer-run weekend of grand tastings and masterclasses that raises funds for charity.",
+   "url": "https://www.victoriawhiskyfestival.com/"
+  },
+  {
+   "id": "whisky-global-vancouver",
+   "name": "Whisky Global",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "city": "Vancouver",
+   "country": "Canada",
+   "venue": "Paradox Hotel",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Vancouver's upscale whisky-tasting weekend in the city centre.",
+   "url": "https://www.thewhiskyglobal.com/"
+  },
+  {
+   "id": "scottish-national-whisky-festival",
+   "name": "Scottish National Whisky Festival",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "city": "Glasgow",
+   "country": "Scotland",
+   "venue": "SWG3",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Glasgow's winter whisky festival at the SWG3 arts venue.",
+   "url": "https://scottishnationalwhiskyfestival.seetickets.com/"
+  },
+  {
+   "id": "wine-paris-be-spirits",
+   "name": "Wine Paris & Be Spirits",
+   "start": "2027-02-15",
+   "end": "2027-02-17",
+   "city": "Paris",
+   "country": "France",
+   "venue": "Paris Expo Porte de Versailles",
+   "cats": [
+    "trade",
+    "spirits"
+   ],
+   "trade": true,
+   "note": "Major wine and spirits trade fair; Be Spirits gathers spirits, mixology and craft producers.",
+   "url": "https://www.wineparis.com/"
+  },
+  {
+   "id": "the-village-nuremberg",
+   "name": "The Village Whisk(e)y Fair",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "city": "Nuremberg",
+   "country": "Germany",
+   "venue": "Messe Nürnberg",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Germany's largest whisky fair.",
+   "url": "https://www.whiskey-messe.de/"
+  },
+  {
+   "id": "welcome-to-whisky",
+   "name": "Welcome to Whisky",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "city": "London",
+   "country": "England",
+   "venue": "Glaziers Hall",
+   "cats": [
+    "whisky"
+   ],
+   "note": "A beginner-friendly whisky show from The Whisky Exchange, focused on education.",
+   "url": "https://www.thewhiskyexchange.com/events/17377/welcome-to-whisky"
+  },
+  {
+   "id": "maltlive-dubai",
+   "name": "MaltLive Dubai",
+   "tba": [
+    2,
+    "Usually February"
+   ],
+   "city": "Dubai",
+   "country": "UAE",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Whisky Live's Middle East edition, presented by Malt Society Arabia. 2027 dates to be confirmed.",
+   "url": "https://www.msa-events.com/"
+  },
+  {
+   "id": "irish-whiskey-day",
+   "name": "International Irish Whiskey Day",
+   "rule": {
+    "t": "fixed",
+    "m": 3,
+    "d": 3
+   },
+   "city": "Ireland",
+   "country": "Worldwide",
+   "cats": [
+    "day",
+    "whisky"
+   ],
+   "note": "A day dedicated to Irish whiskey, held just ahead of St Patrick's Day.",
+   "url": "https://www.irishwhiskeyday.com/",
+   "guide": "/whisky"
+  },
+  {
+   "id": "prowein",
+   "name": "ProWein",
+   "start": "2027-03-07",
+   "end": "2027-03-09",
+   "city": "Düsseldorf",
+   "country": "Germany",
+   "venue": "Messe Düsseldorf",
+   "cats": [
+    "trade",
+    "spirits"
+   ],
+   "trade": true,
+   "note": "International trade fair for wine and spirits.",
+   "url": "https://www.prowein.com/"
+  },
+  {
+   "id": "london-cocktail-week",
+   "name": "London Cocktail Week",
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "city": "London",
+   "country": "England",
+   "venue": "Bars across the city",
+   "cats": [
+    "cocktail"
+   ],
+   "note": "The original city-wide cocktail festival, now held in spring for its 17th edition.",
+   "url": "https://londoncocktailweek.com/"
+  },
+  {
+   "id": "whisky-live-london",
+   "name": "Whisky Live London",
+   "start": "2027-03-19",
+   "end": "2027-03-20",
+   "city": "London",
+   "country": "England",
+   "venue": "The Fireworks Factory, Woolwich Works",
+   "cats": [
+    "whisky"
+   ],
+   "note": "London's long-running whisky and fine spirits show, with trade access on the first day.",
+   "url": "https://www.whiskylive.com/"
+  },
+  {
+   "id": "international-whisky-day",
+   "name": "International Whisk(e)y Day",
+   "rule": {
+    "t": "fixed",
+    "m": 3,
+    "d": 27
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "whisky"
+   ],
+   "note": "Held on 27 March, the birthday of the late whisky writer Michael Jackson.",
+   "url": "https://www.internationalwhiskyday.org/",
+   "guide": "/whisky"
+  },
+  {
+   "id": "cognac-show-london",
+   "name": "Cognac Show",
+   "start": "2027-04-16",
+   "end": "2027-04-17",
+   "city": "London",
+   "country": "England",
+   "venue": "Glaziers Hall",
+   "cats": [
+    "spirits"
+   ],
+   "note": "A celebration of cognac, from the great houses to small growers.",
+   "url": "https://www.cognacshow.com/london/"
+  },
+  {
+   "id": "rhum-fest-paris",
+   "name": "Rhum Fest Paris",
+   "start": "2027-04-17",
+   "end": "2027-04-19",
+   "city": "Paris",
+   "country": "France",
+   "venue": "Parc Floral de Paris",
+   "cats": [
+    "spirits"
+   ],
+   "note": "Nearly 500 rums and cachaças to discover; the final day is reserved for trade.",
+   "url": "https://www.rhumfestparis.com/"
+  },
+  {
+   "id": "limburg-whisky-fair",
+   "name": "The Whisky Fair Limburg",
+   "tba": [
+    4,
+    "Usually late April"
+   ],
+   "city": "Limburg an der Lahn",
+   "country": "Germany",
+   "venue": "Stadthalle Limburg",
+   "cats": [
+    "whisky"
+   ],
+   "note": "A cult fixture for collectors and lovers of rare bottlings.",
+   "url": "https://www.whiskyfair.de/"
+  },
+  {
+   "id": "spirit-of-speyside",
+   "name": "Spirit of Speyside Whisky Festival",
+   "start": "2027-04-28",
+   "end": "2027-05-03",
+   "city": "Speyside",
+   "country": "Scotland",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Hundreds of tastings, tours and dinners across the Speyside distilleries.",
+   "url": "https://www.spiritofspeyside.com/"
+  },
+  {
+   "id": "bcb-london",
+   "name": "BCB London",
+   "start": "2027-05-10",
+   "end": "2027-05-11",
+   "city": "London",
+   "country": "England",
+   "venue": "Tobacco Dock",
+   "cats": [
+    "cocktail",
+    "trade"
+   ],
+   "trade": true,
+   "note": "The UK's bar and beverage trade show, formerly Imbibe Live.",
+   "url": "https://www.barconvent.com/london/"
+  },
+  {
+   "id": "vinexpo-americas",
+   "name": "Vinexpo Americas & Be Spirits",
+   "start": "2027-05-11",
+   "end": "2027-05-12",
+   "city": "Miami",
+   "country": "United States",
+   "cats": [
+    "trade",
+    "spirits"
+   ],
+   "trade": true,
+   "note": "Wine and spirits trade show for the Americas.",
+   "url": "https://www.vinexposium.com/en/our-events/"
+  },
+  {
+   "id": "world-cocktail-day",
+   "name": "World Cocktail Day",
+   "rule": {
+    "t": "fixed",
+    "m": 5,
+    "d": 13
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "cocktail"
+   ],
+   "note": "Marks the first published definition of the cocktail, on 13 May 1806.",
+   "guide": "/best-bars-by-city"
+  },
+  {
+   "id": "world-whisky-day",
+   "name": "World Whisky Day",
+   "rule": {
+    "t": "nth",
+    "m": 5,
+    "n": 3,
+    "w": 6
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "whisky"
+   ],
+   "note": "A global celebration of whisky on the third Saturday of May, held since 2012.",
+   "url": "https://worldwhiskyday.com/",
+   "guide": "/whisky"
+  },
+  {
+   "id": "tokyo-barshow",
+   "name": "Tokyo International BarShow",
+   "tba": [
+    5,
+    "Usually the second weekend of May"
+   ],
+   "city": "Tokyo",
+   "country": "Japan",
+   "venue": "Tokyo Dome City Prism Hall",
+   "cats": [
+    "cocktail"
+   ],
+   "note": "One of Asia's largest bar and drinks shows, first held in 2012.",
+   "url": "https://www.tokyobarshow.com/"
+  },
+  {
+   "id": "campbeltown-malts-festival",
+   "name": "Campbeltown Malts Festival",
+   "tba": [
+    5,
+    "Usually late May"
+   ],
+   "city": "Campbeltown",
+   "country": "Scotland",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Open days and tastings at Springbank, Glen Scotia and Glengyle."
+  },
+  {
+   "id": "tequila-mezcal-show",
+   "name": "Tequila & Mezcal Show",
+   "start": "2027-05-21",
+   "end": "2027-05-22",
+   "city": "London",
+   "country": "England",
+   "venue": "Glaziers Hall",
+   "cats": [
+    "spirits"
+   ],
+   "note": "More than 250 tequilas, mezcals and agave spirits to taste.",
+   "url": "https://www.thewhiskyexchange.com/events/17328/tequila-mezcal-show"
+  },
+  {
+   "id": "feis-ile",
+   "name": "Fèis Ìle, The Islay Festival",
+   "start": "2027-05-28",
+   "end": "2027-06-06",
+   "city": "Isle of Islay",
+   "country": "Scotland",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Islay's festival of malt and music, with an open day at each distillery.",
+   "url": "https://feisile.co.uk/"
+  },
+  {
+   "id": "dublin-cocktail-week",
+   "name": "Dublin Cocktail Week",
+   "start": "2027-06-04",
+   "end": "2027-06-13",
+   "city": "Dublin",
+   "country": "Ireland",
+   "venue": "Bars across the city",
+   "cats": [
+    "cocktail"
+   ],
+   "note": "Ten days of signature cocktails at bars and restaurants across the city.",
+   "url": "https://www.visitdublin.com/dublin-cocktail-week-2027"
+  },
+  {
+   "id": "bcb-brooklyn",
+   "name": "Bar Convent Brooklyn",
+   "start": "2027-06-08",
+   "end": "2027-06-09",
+   "city": "Brooklyn, New York",
+   "country": "United States",
+   "cats": [
+    "cocktail",
+    "trade"
+   ],
+   "trade": true,
+   "note": "The US edition of Bar Convent, for bar and beverage professionals.",
+   "url": "https://www.barconventbrooklyn.com/"
+  },
+  {
+   "id": "vinexpo-asia",
+   "name": "Vinexpo Asia & Be Spirits",
+   "start": "2027-06-08",
+   "end": "2027-06-10",
+   "city": "Hong Kong",
+   "country": "China",
+   "cats": [
+    "trade",
+    "spirits"
+   ],
+   "trade": true,
+   "note": "Asia's wine and spirits trade show.",
+   "url": "https://www.vinexposium.com/en/our-events/"
+  },
+  {
+   "id": "world-gin-day",
+   "name": "World Gin Day",
+   "rule": {
+    "t": "nth",
+    "m": 6,
+    "n": 2,
+    "w": 6
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "spirits"
+   ],
+   "note": "A worldwide celebration of gin on the second Saturday of June.",
+   "url": "https://www.worldginday.com/",
+   "guide": "/gin"
+  },
+  {
+   "id": "national-bourbon-day",
+   "name": "National Bourbon Day",
+   "rule": {
+    "t": "fixed",
+    "m": 6,
+    "d": 14
+   },
+   "city": "United States",
+   "country": "",
+   "cats": [
+    "day",
+    "whisky"
+   ],
+   "note": "A US celebration of bourbon, declared a distinctive product of the United States in 1964.",
+   "guide": "/whisky"
+  },
+  {
+   "id": "istanbul-cocktail-festival",
+   "name": "Istanbul Cocktail Festival",
+   "tba": [
+    6,
+    "Usually June, with a September edition"
+   ],
+   "city": "Istanbul",
+   "country": "Türkiye",
+   "venue": "LifePark",
+   "cats": [
+    "cocktail"
+   ],
+   "note": "Türkiye's cocktail festival, with bar stands, workshops and live music.",
+   "url": "https://www.cocktailfestival.com.tr/"
+  },
+  {
+   "id": "world-martini-day",
+   "name": "World Martini Day",
+   "rule": {
+    "t": "nth",
+    "m": 6,
+    "n": 3,
+    "w": 6
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "cocktail"
+   ],
+   "note": "Closes World Gin Week on the third Saturday of June.",
+   "guide": "/gin"
+  },
+  {
+   "id": "world-rum-day",
+   "name": "World Rum Day",
+   "rule": {
+    "t": "nth",
+    "m": 7,
+    "n": 2,
+    "w": 6
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "spirits"
+   ],
+   "note": "Celebrated on the second Saturday of July since 2019.",
+   "guide": "/rum"
+  },
+  {
+   "id": "rum-show-london",
+   "name": "Rum Show",
+   "start": "2027-07-16",
+   "end": "2027-07-17",
+   "city": "London",
+   "country": "England",
+   "venue": "Glaziers Hall",
+   "cats": [
+    "spirits"
+   ],
+   "note": "A summer showcase of rums from around the world.",
+   "url": "https://www.therumshow.com/london/"
+  },
+  {
+   "id": "feria-del-mezcal",
+   "name": "Feria del Mezcal",
+   "tba": [
+    7,
+    "Usually the second half of July"
+   ],
+   "city": "Oaxaca",
+   "country": "Mexico",
+   "venue": "Centro Cultural y de Convenciones de Oaxaca",
+   "cats": [
+    "spirits"
+   ],
+   "note": "Oaxaca's mezcal fair, held alongside the Guelaguetza celebrations.",
+   "guide": "/tequila"
+  },
+  {
+   "id": "tequila-day",
+   "name": "National & International Tequila Day",
+   "rule": {
+    "t": "fixed",
+    "m": 7,
+    "d": 24
+   },
+   "city": "Mexico",
+   "country": "Worldwide",
+   "cats": [
+    "day",
+    "spirits"
+   ],
+   "note": "Mexico's official National Tequila Day since 2026, aligned with the international date.",
+   "guide": "/tequila"
+  },
+  {
+   "id": "tales-of-the-cocktail",
+   "name": "Tales of the Cocktail",
+   "start": "2027-07-25",
+   "end": "2027-07-30",
+   "city": "New Orleans",
+   "country": "United States",
+   "cats": [
+    "cocktail",
+    "trade"
+   ],
+   "note": "The global drinks conference marks its 25th edition, with seminars and the Spirited Awards.",
+   "url": "https://talesofthecocktail.org/"
+  },
+  {
+   "id": "bourbon-heritage-month",
+   "name": "Bourbon Heritage Month",
+   "rule": {
+    "t": "month",
+    "m": 9
+   },
+   "city": "United States",
+   "country": "",
+   "cats": [
+    "day",
+    "whisky"
+   ],
+   "note": "September is National Bourbon Heritage Month in the United States.",
+   "url": "https://kybourbon.com/",
+   "guide": "/whisky"
+  },
+  {
+   "id": "kentucky-bourbon-festival",
+   "name": "Kentucky Bourbon Festival",
+   "start": "2027-09-15",
+   "end": "2027-09-19",
+   "label": "15–16 & 18–19 Sep",
+   "city": "Bardstown, Kentucky",
+   "country": "United States",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Two two-day sessions in Bardstown with more than 70 distillery brands.",
+   "url": "https://kybourbonfestival.com/"
+  },
+  {
+   "id": "whisky-live-paris",
+   "name": "Whisky Live Paris",
+   "start": "2027-09-25",
+   "end": "2027-09-27",
+   "city": "Paris",
+   "country": "France",
+   "venue": "Grande Halle de la Villette",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Europe's largest whisky and spirits tasting show, with a trade day on the Monday.",
+   "url": "https://www.whiskylive.fr/"
+  },
+  {
+   "id": "the-whisky-show",
+   "name": "The Whisky Show",
+   "start": "2027-10-01",
+   "end": "2027-10-03",
+   "city": "London",
+   "country": "England",
+   "venue": "Old Billingsgate",
+   "cats": [
+    "whisky"
+   ],
+   "note": "The Whisky Exchange's flagship festival, with country zones and an Old & Rare area.",
+   "url": "https://whiskyshow.com/london/"
+  },
+  {
+   "id": "bar-convent-berlin",
+   "name": "Bar Convent Berlin",
+   "start": "2027-10-04",
+   "end": "2027-10-05",
+   "city": "Berlin",
+   "country": "Germany",
+   "venue": "Messe Berlin",
+   "cats": [
+    "cocktail",
+    "trade"
+   ],
+   "trade": true,
+   "note": "The largest trade fair for the bar and beverage industry, now over two days.",
+   "url": "https://www.barconvent.com/berlin/"
+  },
+  {
+   "id": "the-50-best-bars",
+   "name": "The World's 50 Best Bars",
+   "tba": [
+    10,
+    "Usually early October"
+   ],
+   "city": "Host city to be announced",
+   "country": "",
+   "cats": [
+    "cocktail"
+   ],
+   "note": "The annual ranking of the world's best bars, revealed at a live ceremony.",
+   "url": "https://www.theworlds50best.com/bars/"
+  },
+  {
+   "id": "whiskyfest-new-york",
+   "name": "WhiskyFest New York",
+   "tba": [
+    11,
+    "Usually November"
+   ],
+   "city": "New York",
+   "country": "United States",
+   "venue": "New York Marriott Marquis",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Whisky Advocate's evening grand tasting in Times Square.",
+   "url": "https://www.whiskyfest.com/"
+  },
+  {
+   "id": "world-class-dubai",
+   "name": "World Class Global Final",
+   "tba": [
+    null,
+    "2027, dates to be announced"
+   ],
+   "city": "Dubai",
+   "country": "UAE",
+   "cats": [
+    "cocktail"
+   ],
+   "note": "Diageo has said its global bartending final returns to Dubai in 2027."
+  }
+ ]
+}
