@@ -11,7 +11,7 @@ The site loads these files through jsDelivr:
 - `https://cdn.jsdelivr.net/gh/kaanbuyukkopru/atg-spirits-calendar@main/events.json`
 - `https://cdn.jsdelivr.net/gh/kaanbuyukkopru/atg-spirits-calendar@main/distilleries.json`
 
-Each Squarespace code block also carries its own copy of the data, so the page still works if this file cannot be reached.
+The site (the aroundtheglass-site repo, on Cloudflare Pages) also builds a copy of both files into each page at deploy time, so the pages render without waiting for a request; on load they ask jsDelivr for this repo's copy and redraw if it is newer.
 
 ## events.json
 
@@ -31,4 +31,4 @@ Optional: `venue`, `url` (official site only), `guide` (a page on aroundtheglass
 
 A scheduled task runs on the 1st of each month: it checks organisers' announcements, fills in confirmed dates, moves past events to next year's edition when announced, keeps every link official, validates the JSON and commits here.
 
-`squarespace/` holds the code blocks as installed on the site, for reference.
+`squarespace/` holds the old Squarespace code blocks, kept for reference only; the site no longer uses them.
