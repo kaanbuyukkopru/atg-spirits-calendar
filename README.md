@@ -15,7 +15,7 @@ Each Squarespace code block also carries its own copy of the data, so the page s
 
 ## events.json
 
-`{"updated": "YYYY-MM-DD", "events": [...]}`. Each event has `id`, `name`, `city`, `country`, `cats` (any of `whisky`, `cocktail`, `spirits`, `trade`, `day`), `note` (130 characters at most) and one way of dating it:
+`{"updated": "YYYY-MM-DD", "events": [...]}`. Each event has `id`, `name`, `city`, `country`, `cats` (any of `whisky`, `gin`, `rum`, `agave`, `brandy`, `vodka`, `asian`, `cocktail`, `spirits`, `trade`, `day`; `rum` covers cachaça, `agave` tequila and mezcal, `brandy` cognac, armagnac, pisco and grappa, `asian` baijiu, shochu and awamori, and `spirits` a show for many spirits), `note` (130 characters at most) and one way of dating it:
 
 - `start` and `end` (`YYYY-MM-DD`) when the organiser has confirmed the dates
 - `tba`: `[month or null, "Usually ..."]` while dates are not announced
@@ -25,7 +25,7 @@ Optional: `venue`, `url` (official site only), `guide` (a page on aroundtheglass
 
 ## distilleries.json
 
-`{"updated": "YYYY-MM-DD", "d": [...], "labels": [...]}`. Each distillery has `id`, `n` (name), `r` (region), `c` (country), `k` (style), `y` (founded), `la`/`lo` (coordinates), `t` (short note), `b` (`new`, `revived` or null) and optional `w` (official website).
+`{"updated": "YYYY-MM-DD", "d": [...], "labels": [...]}`. Each distillery has `id`, `n` (name), `r` (region), `c` (country), `k` (style: `scotch`, `irish`, `japanese`, `american`, `world`, `gin`, `rum`, `agave`, `brandy`, `vodka`, `asian` or `other`), `y` (founded), `la`/`lo` (coordinates), `t` (short note), `b` (`new`, `revived` or null) and optional `w` (official website).
 
 ## Monthly update
 

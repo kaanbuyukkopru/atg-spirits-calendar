@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "events": [
+  {
+   "id": "whisky-global-vancouver",
+   "name": "Whisky Global",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "city": "Vancouver",
+   "country": "Canada",
+   "venue": "Paradox Hotel",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Vancouver's upscale whisky-tasting weekend in the city centre.",
+   "url": "https://www.thewhiskyglobal.com/"
+  },
+  {
+   "id": "scottish-national-whisky-festival",
+   "name": "Scottish National Whisky Festival",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "city": "Glasgow",
+   "country": "Scotland",
+   "venue": "SWG3",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Glasgow's winter whisky festival at the SWG3 arts venue.",
+   "url": "https://scottishnationalwhiskyfestival.seetickets.com/"
+  },
   {
    "id": "burns-night",
    "name": "Burns Night",
@@ -33,34 +61,6 @@
    ],
    "note": "Volunteer-run weekend of grand tastings and masterclasses that raises funds for charity.",
    "url": "https://www.victoriawhiskyfestival.com/"
-  },
-  {
-   "id": "whisky-global-vancouver",
-   "name": "Whisky Global",
-   "start": "2027-01-22",
-   "end": "2027-01-23",
-   "city": "Vancouver",
-   "country": "Canada",
-   "venue": "Paradox Hotel",
-   "cats": [
-    "whisky"
-   ],
-   "note": "Vancouver's upscale whisky-tasting weekend in the city centre.",
-   "url": "https://www.thewhiskyglobal.com/"
-  },
-  {
-   "id": "scottish-national-whisky-festival",
-   "name": "Scottish National Whisky Festival",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "city": "Glasgow",
-   "country": "Scotland",
-   "venue": "SWG3",
-   "cats": [
-    "whisky"
-   ],
-   "note": "Glasgow's winter whisky festival at the SWG3 arts venue.",
-   "url": "https://scottishnationalwhiskyfestival.seetickets.com/"
   },
   {
    "id": "wine-paris-be-spirits",
@@ -210,7 +210,8 @@
    "country": "England",
    "venue": "Glaziers Hall",
    "cats": [
-    "spirits"
+    "spirits",
+    "brandy"
    ],
    "note": "A celebration of cognac, from the great houses to small growers.",
    "url": "https://www.cognacshow.com/london/"
@@ -224,7 +225,8 @@
    "country": "France",
    "venue": "Parc Floral de Paris",
    "cats": [
-    "spirits"
+    "spirits",
+    "rum"
    ],
    "note": "Nearly 500 rums and cachaças to discover; the final day is reserved for trade.",
    "url": "https://www.rhumfestparis.com/"
@@ -326,6 +328,21 @@
    "guide": "/whisky"
   },
   {
+   "id": "tequila-mezcal-show",
+   "name": "Tequila & Mezcal Show",
+   "start": "2027-05-21",
+   "end": "2027-05-22",
+   "city": "London",
+   "country": "England",
+   "venue": "Glaziers Hall",
+   "cats": [
+    "spirits",
+    "agave"
+   ],
+   "note": "More than 250 tequilas, mezcals and agave spirits to taste.",
+   "url": "https://www.thewhiskyexchange.com/events/17328/tequila-mezcal-show"
+  },
+  {
    "id": "tokyo-barshow",
    "name": "Tokyo International BarShow",
    "tba": [
@@ -354,20 +371,6 @@
     "whisky"
    ],
    "note": "Open days and tastings at Springbank, Glen Scotia and Glengyle."
-  },
-  {
-   "id": "tequila-mezcal-show",
-   "name": "Tequila & Mezcal Show",
-   "start": "2027-05-21",
-   "end": "2027-05-22",
-   "city": "London",
-   "country": "England",
-   "venue": "Glaziers Hall",
-   "cats": [
-    "spirits"
-   ],
-   "note": "More than 250 tequilas, mezcals and agave spirits to taste.",
-   "url": "https://www.thewhiskyexchange.com/events/17328/tequila-mezcal-show"
   },
   {
    "id": "feis-ile",
@@ -439,7 +442,8 @@
    "country": "",
    "cats": [
     "day",
-    "spirits"
+    "spirits",
+    "gin"
    ],
    "note": "A worldwide celebration of gin on the second Saturday of June.",
    "url": "https://www.worldginday.com/",
@@ -463,6 +467,25 @@
    "guide": "/whisky"
   },
   {
+   "id": "world-martini-day",
+   "name": "World Martini Day",
+   "rule": {
+    "t": "nth",
+    "m": 6,
+    "n": 3,
+    "w": 6
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "cocktail",
+    "gin"
+   ],
+   "note": "Closes World Gin Week on the third Saturday of June.",
+   "guide": "/gin"
+  },
+  {
    "id": "istanbul-cocktail-festival",
    "name": "Istanbul Cocktail Festival",
    "tba": [
@@ -479,24 +502,6 @@
    "url": "https://www.cocktailfestival.com.tr/"
   },
   {
-   "id": "world-martini-day",
-   "name": "World Martini Day",
-   "rule": {
-    "t": "nth",
-    "m": 6,
-    "n": 3,
-    "w": 6
-   },
-   "city": "Worldwide",
-   "country": "",
-   "cats": [
-    "day",
-    "cocktail"
-   ],
-   "note": "Closes World Gin Week on the third Saturday of June.",
-   "guide": "/gin"
-  },
-  {
    "id": "world-rum-day",
    "name": "World Rum Day",
    "rule": {
@@ -509,7 +514,8 @@
    "country": "",
    "cats": [
     "day",
-    "spirits"
+    "spirits",
+    "rum"
    ],
    "note": "Celebrated on the second Saturday of July since 2019.",
    "guide": "/rum"
@@ -523,26 +529,28 @@
    "country": "England",
    "venue": "Glaziers Hall",
    "cats": [
-    "spirits"
+    "spirits",
+    "rum"
    ],
    "note": "A summer showcase of rums from around the world.",
    "url": "https://www.therumshow.com/london/"
   },
   {
-   "id": "feria-del-mezcal",
-   "name": "Feria del Mezcal",
-   "tba": [
-    7,
-    "Usually the second half of July"
-   ],
-   "city": "Oaxaca",
-   "country": "Mexico",
-   "venue": "Centro Cultural y de Convenciones de Oaxaca",
+   "id": "dia-del-pisco",
+   "name": "Día Nacional del Pisco",
+   "rule": {
+    "t": "nth",
+    "m": 7,
+    "n": 4,
+    "w": 0
+   },
+   "city": "Peru",
+   "country": "",
    "cats": [
-    "spirits"
+    "day",
+    "brandy"
    ],
-   "note": "Oaxaca's mezcal fair, held alongside the Guelaguetza celebrations.",
-   "guide": "/tequila"
+   "note": "Peru's national pisco day, held on the fourth Sunday of July since 1999."
   },
   {
    "id": "tequila-day",
@@ -556,7 +564,8 @@
    "country": "Worldwide",
    "cats": [
     "day",
-    "spirits"
+    "spirits",
+    "agave"
    ],
    "note": "Mexico's official National Tequila Day since 2026, aligned with the international date.",
    "guide": "/tequila"
@@ -576,6 +585,57 @@
    "url": "https://talesofthecocktail.org/"
   },
   {
+   "id": "feria-del-mezcal",
+   "name": "Feria del Mezcal",
+   "tba": [
+    7,
+    "Usually the second half of July"
+   ],
+   "city": "Oaxaca",
+   "country": "Mexico",
+   "venue": "Centro Cultural y de Convenciones de Oaxaca",
+   "cats": [
+    "spirits",
+    "agave"
+   ],
+   "note": "Oaxaca's mezcal fair, held alongside the Guelaguetza celebrations.",
+   "guide": "/tequila"
+  },
+  {
+   "id": "fete-du-cognac",
+   "name": "Fête du Cognac",
+   "tba": [
+    7,
+    "Usually late July"
+   ],
+   "city": "Cognac",
+   "country": "France",
+   "venue": "Parc François Ier",
+   "cats": [
+    "brandy"
+   ],
+   "note": "Summer festival in the heart of Cognac since 1997, with cognac bars, local food and evening concerts.",
+   "url": "https://lafeteducognac.fr/",
+   "guide": "/cognac"
+  },
+  {
+   "id": "world-baijiu-day",
+   "name": "World Baijiu Day",
+   "rule": {
+    "t": "fixed",
+    "m": 8,
+    "d": 9
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "asian"
+   ],
+   "note": "Held on 9 August since 2015; in Mandarin the date sounds close to baijiu.",
+   "url": "https://worldbaijiuday.com/"
+  },
+  {
    "id": "bourbon-heritage-month",
    "name": "Bourbon Heritage Month",
    "rule": {
@@ -591,6 +651,23 @@
    "note": "September is National Bourbon Heritage Month in the United States.",
    "url": "https://kybourbon.com/",
    "guide": "/whisky"
+  },
+  {
+   "id": "dia-da-cachaca",
+   "name": "Dia Nacional da Cachaça",
+   "rule": {
+    "t": "fixed",
+    "m": 9,
+    "d": 13
+   },
+   "city": "Brazil",
+   "country": "",
+   "cats": [
+    "day",
+    "rum"
+   ],
+   "note": "Marks 13 September 1661, when the Portuguese crown lifted its ban on cachaça.",
+   "guide": "/rum"
   },
   {
    "id": "kentucky-bourbon-festival",
@@ -651,6 +728,23 @@
    "url": "https://www.barconvent.com/berlin/"
   },
   {
+   "id": "world-vodka-day",
+   "name": "World Vodka Day",
+   "rule": {
+    "t": "fixed",
+    "m": 10,
+    "d": 4
+   },
+   "city": "Worldwide",
+   "country": "",
+   "cats": [
+    "day",
+    "vodka"
+   ],
+   "note": "Held on 4 October, which is National Vodka Day in the United States.",
+   "guide": "/vodka"
+  },
+  {
    "id": "the-50-best-bars",
    "name": "The World's 50 Best Bars",
    "tba": [
@@ -664,6 +758,39 @@
    ],
    "note": "The annual ranking of the world's best bars, revealed at a live ceremony.",
    "url": "https://www.theworlds50best.com/bars/"
+  },
+  {
+   "id": "uk-rumfest",
+   "name": "UK RumFest",
+   "tba": [
+    10,
+    "Usually mid-October"
+   ],
+   "city": "London",
+   "country": "England",
+   "venue": "ILEC Conference Centre",
+   "cats": [
+    "rum"
+   ],
+   "note": "London's long-running rum festival, with hundreds of rums, masterclasses and a trade day.",
+   "url": "https://rumfest.co.uk/",
+   "guide": "/rum"
+  },
+  {
+   "id": "shochu-awamori-day",
+   "name": "Honkaku Shochu & Awamori Day",
+   "rule": {
+    "t": "fixed",
+    "m": 11,
+    "d": 1
+   },
+   "city": "Japan",
+   "country": "",
+   "cats": [
+    "day",
+    "asian"
+   ],
+   "note": "Japan's day for shochu and awamori since 1987, as the season's first new releases arrive."
   },
   {
    "id": "whiskyfest-new-york",
