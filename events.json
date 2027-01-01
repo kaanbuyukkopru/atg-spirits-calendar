@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "events": [
+  {
+   "id": "victoria-whisky-festival",
+   "name": "Victoria Whisky Festival",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "city": "Victoria, BC",
+   "country": "Canada",
+   "venue": "Hotel Grand Pacific",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Volunteer-run weekend of grand tastings and masterclasses that raises funds for charity.",
+   "url": "https://www.victoriawhiskyfestival.com/"
+  },
   {
    "id": "whisky-global-vancouver",
    "name": "Whisky Global",
@@ -45,22 +59,6 @@
    ],
    "note": "Scotland's toast to Robert Burns, marked with haggis, poetry and a dram of Scotch.",
    "guide": "/whisky"
-  },
-  {
-   "id": "victoria-whisky-festival",
-   "name": "Victoria Whisky Festival",
-   "tba": [
-    1,
-    "Usually mid-January"
-   ],
-   "city": "Victoria, BC",
-   "country": "Canada",
-   "venue": "Hotel Grand Pacific",
-   "cats": [
-    "whisky"
-   ],
-   "note": "Volunteer-run weekend of grand tastings and masterclasses that raises funds for charity.",
-   "url": "https://www.victoriawhiskyfestival.com/"
   },
   {
    "id": "wine-paris-be-spirits",
@@ -234,10 +232,8 @@
   {
    "id": "limburg-whisky-fair",
    "name": "The Whisky Fair Limburg",
-   "tba": [
-    4,
-    "Usually late April"
-   ],
+   "start": "2027-04-24",
+   "end": "2027-04-25",
    "city": "Limburg an der Lahn",
    "country": "Germany",
    "venue": "Stadthalle Limburg",
@@ -536,6 +532,21 @@
    "url": "https://www.therumshow.com/london/"
   },
   {
+   "id": "fete-du-cognac",
+   "name": "Fête du Cognac",
+   "start": "2027-07-21",
+   "end": "2027-07-24",
+   "city": "Cognac",
+   "country": "France",
+   "venue": "Parc François Ier",
+   "cats": [
+    "brandy"
+   ],
+   "note": "Summer festival in the heart of Cognac since 1997, with cognac bars, local food and evening concerts.",
+   "url": "https://lafeteducognac.fr/",
+   "guide": "/cognac"
+  },
+  {
    "id": "dia-del-pisco",
    "name": "Día Nacional del Pisco",
    "rule": {
@@ -600,23 +611,6 @@
    ],
    "note": "Oaxaca's mezcal fair, held alongside the Guelaguetza celebrations.",
    "guide": "/tequila"
-  },
-  {
-   "id": "fete-du-cognac",
-   "name": "Fête du Cognac",
-   "tba": [
-    7,
-    "Usually late July"
-   ],
-   "city": "Cognac",
-   "country": "France",
-   "venue": "Parc François Ier",
-   "cats": [
-    "brandy"
-   ],
-   "note": "Summer festival in the heart of Cognac since 1997, with cognac bars, local food and evening concerts.",
-   "url": "https://lafeteducognac.fr/",
-   "guide": "/cognac"
   },
   {
    "id": "world-baijiu-day",
@@ -757,18 +751,16 @@
     "cocktail"
    ],
    "note": "The annual ranking of the world's best bars, revealed at a live ceremony.",
-   "url": "https://www.theworlds50best.com/bars/"
+   "url": "https://www.the50.com/bars/"
   },
   {
    "id": "uk-rumfest",
    "name": "UK RumFest",
-   "tba": [
-    10,
-    "Usually mid-October"
-   ],
+   "start": "2027-10-16",
+   "end": "2027-10-17",
    "city": "London",
    "country": "England",
-   "venue": "ILEC Conference Centre",
+   "venue": "Mercure London Suite Conference Centre, Earls Court",
    "cats": [
     "rum"
    ],
@@ -791,6 +783,20 @@
     "asian"
    ],
    "note": "Japan's day for shochu and awamori since 1987, as the season's first new releases arrive."
+  },
+  {
+   "id": "interwhisky",
+   "name": "InterWhisky",
+   "start": "2027-11-19",
+   "end": "2027-11-21",
+   "city": "Wiesbaden",
+   "country": "Germany",
+   "venue": "Kurhaus Wiesbaden",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Long-running whisky fair held since 1997, at the Kurhaus Wiesbaden since 2024.",
+   "url": "https://interwhisky.de/"
   },
   {
    "id": "whiskyfest-new-york",
