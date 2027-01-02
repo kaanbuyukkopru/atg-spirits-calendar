@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "events": [
   {
    "id": "victoria-whisky-festival",
@@ -61,6 +61,19 @@
    "guide": "/whisky"
   },
   {
+   "id": "maltlive-dubai",
+   "name": "MaltLive Dubai",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "city": "Dubai",
+   "country": "UAE",
+   "cats": [
+    "whisky"
+   ],
+   "note": "Whisky Live's Middle East edition, presented by Malt Society Arabia.",
+   "url": "https://www.msa-events.com/"
+  },
+  {
    "id": "wine-paris-be-spirits",
    "name": "Wine Paris & Be Spirits",
    "start": "2027-02-15",
@@ -103,21 +116,6 @@
    ],
    "note": "A beginner-friendly whisky show from The Whisky Exchange, focused on education.",
    "url": "https://www.thewhiskyexchange.com/events/17377/welcome-to-whisky"
-  },
-  {
-   "id": "maltlive-dubai",
-   "name": "MaltLive Dubai",
-   "tba": [
-    2,
-    "Usually February"
-   ],
-   "city": "Dubai",
-   "country": "UAE",
-   "cats": [
-    "whisky"
-   ],
-   "note": "Whisky Live's Middle East edition, presented by Malt Society Arabia. 2027 dates to be confirmed.",
-   "url": "https://www.msa-events.com/"
   },
   {
    "id": "irish-whiskey-day",
